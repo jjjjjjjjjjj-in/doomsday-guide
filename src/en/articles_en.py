@@ -213,9 +213,14 @@ ARTICLES_EN = [
         slug="multiverse",
         title="How the Multiverse Works: What to Know Before Doomsday",
         desc="The TVA, the Sacred Timeline, incursions, the Fantastic Four's other Earth, and how the Fox X-Men joined: the multiverse basics to know before Doomsday.",
-        updated="2026-10-31",
+        updated="2026-11-30",
         body="""
 <p>Doomsday is expected to involve <strong>heroes from different universes</strong>: the MCU's Earth, the Fantastic Four's Earth, and the classic X-Men's world. Here are the basics of the multiverse, title by title.</p>
+
+<figure class="diagram">
+<a href="../../assets/multiverse-map.jpg" target="_blank" rel="noopener"><img src="../../assets/multiverse-map.jpg" alt="Diagram of the multiverse (labels in Japanese). Worlds such as Earth-616, Earth-828, Earth-838 and Earth-10005 are stacked vertically, each with its own timeline running to the right. Timelines branch off, the TVA prunes unwanted branches, and some people, like America Chavez, travel between worlds." width="1199" height="1312" loading="lazy"></a>
+<figcaption>How the multiverse works (diagram labels are in Japanese). Vertical = worlds (Earth-616 = the MCU, Earth-828 = the Fantastic Four, Earth-838 = the other Earth in Multiverse of Madness, Earth-10005 = Fox's X-Men). Horizontal = time. When a timeline branches, a world with a different possibility is born, and the TVA prunes unwanted branches. Tap to enlarge.</figcaption>
+</figure>
 
 <h2>1. Why does the multiverse exist? Loki</h2>
 <p><a href="../#loki-s1">Loki Season 1</a> reveals that time was kept on a single Sacred Timeline by the TVA (Time Variance Authority). In the finale, the one in charge falls, and the timeline begins to branch endlessly. This is where today's multiverse begins.</p>

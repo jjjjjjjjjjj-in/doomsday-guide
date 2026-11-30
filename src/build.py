@@ -590,6 +590,7 @@ def main():
     shutil.copy(os.path.join(SRC, "site.css"), os.path.join(ROOT, "assets", "site.css"))
     shutil.copy(os.path.join(SRC, "app.js"), os.path.join(ROOT, "assets", "app.js"))
     shutil.copy(os.path.join(SRC, "sticky.js"), os.path.join(ROOT, "assets", "sticky.js"))
+    shutil.copy(os.path.join(SRC, "multiverse-map.jpg"), os.path.join(ROOT, "assets", "multiverse-map.jpg"))
 
     def write(path, text):
         with open(os.path.join(ROOT, path), "w", encoding="utf-8") as f:
