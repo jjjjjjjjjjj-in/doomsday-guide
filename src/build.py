@@ -22,12 +22,12 @@ from importance import IMPORTANCE, MUST_LINE  # noqa: E402
 import ads  # noqa: E402
 from official import OFFICIAL  # noqa: E402
 from urllib.parse import quote as _q  # noqa: E402
-from trailers import TRAILERS  # noqa: E402
+from trailers import TRAILERS, TRAILERS_JA  # noqa: E402
 import film_guides  # noqa: E402
 from film_guides import GUIDES as FILM_GUIDES, NO_STORY  # noqa: E402
 
 BASE_URL = "https://mocchima.com/doomsday-guide/"
-UPDATED = "2026-11-02"
+UPDATED = "2026-11-30"
 SITE_NAME = "ドゥームズデイ予習ガイド"
 
 # Google Search Console の「HTMLタグ」で確認するときの content の値（例: "abc123..."）
@@ -66,7 +66,7 @@ CAT_LABEL = {"xmen": "X-MEN", "infinity": "インフィニティ・サーガ", "
 
 def trailer_button(t):
     """確認済みの公式予告編があるときだけ、別タブで開くリンクを出す（チャンネル検索のリンクは出さない）"""
-    entry = TRAILERS.get(t["slug"])
+    entry = TRAILERS_JA.get(t["slug"]) or TRAILERS.get(t["slug"])
     label = "公式予告編を見る（YouTube）"
     if not entry:
         return ""

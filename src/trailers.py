@@ -7,6 +7,7 @@ CHANNELS = {
     "marvel": ("Marvel Entertainment 公式チャンネル", "https://www.youtube.com/@marvel"),
     "sony": ("Sony Pictures Entertainment 公式チャンネル", "https://www.youtube.com/@SonyPictures"),
     "fox": ("20th Century Studios 公式チャンネル", "https://www.youtube.com/@20thCenturyStudios"),
+    "marvel_jp": ("マーベル公式（日本）チャンネル", "https://www.youtube.com/@marveljapan"),
 }
 
 TRAILERS = {
@@ -71,5 +72,14 @@ TRAILERS = {
     "visionquest": ("https://www.youtube.com/watch?v=sXKnmgmbkoE", CHANNELS["marvel"][0]),
     "spider-man-2002": ("https://www.youtube.com/watch?v=t06RUxPbp_c", CHANNELS["sony"][0]),
     "spider-man-3-2007": ("https://www.youtube.com/watch?v=e5wUilOeOmg", CHANNELS["sony"][0]),
-    "avengers-doomsday": ("https://www.youtube.com/watch?v=irVNGjRFZGk", CHANNELS["marvel"][0]),
+    # 2026-11-30: 最終予告編（2026-11-23 公開）に差し替え。oEmbed で author_name「Marvel Entertainment」、
+    #   title「Avengers: Doomsday | Final Trailer | In Theaters December 18」を確認。英語版（/en/）はこちらを使う。
+    "avengers-doomsday": ("https://www.youtube.com/watch?v=Wb8Tq_HD4E8", CHANNELS["marvel"][0]),
+}
+
+# 日本語版だけ別の動画にする作品（日本の公式チャンネルの版）。ここにない作品は TRAILERS を使う。
+TRAILERS_JA = {
+    # 2026-11-30: oEmbed で author_name「マーベル公式」（@marveljapan）、
+    #   title「「アベンジャーズ／ドゥームズデイ」本予告編｜12月18日(金)劇場公開｜MARVEL(マーベル)」を確認（2026-11-23 公開）。
+    "avengers-doomsday": ("https://www.youtube.com/watch?v=9LYsxzFHF1E", CHANNELS["marvel_jp"][0]),
 }

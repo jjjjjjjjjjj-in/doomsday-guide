@@ -47,6 +47,7 @@
 - 映画会社・配給会社の公式チャンネル（Marvel Entertainment @marvel、Sony Pictures @SonyPictures、20th Century Studios @20thCenturyStudios、日本の公式チャンネルなど）の動画だけ。
 - 各候補を `https://www.youtube.com/oembed?format=json&url=<動画URL>` で取得し、author_name（チャンネル）と title（作品名）が一致するものだけ採用する。確認できない作品は登録しない。推測したURLは使わない。
 - 先に `CHANNELS` の3つのチャンネルURLが本物か、チャンネルページで確認する。
+- 日本語版だけ日本の公式チャンネル（マーベル公式 @marveljapan）の動画にしたい作品は `TRAILERS_JA` に入れる（英語版は `TRAILERS` のまま）。2026-11-30、ドゥームズデイを最終予告編に差し替え（日本語版は「本予告編」9LYsxzFHF1E、英語版は @marvel の Final Trailer Wb8Tq_HD4E8）。
 - 動画やサムネイルは埋め込まない。別タブで開く普通のリンクにする。
 - 追加したらビルドして push し、確認できた作品と、できなかった作品を運営者に報告する。
 
