@@ -22,12 +22,12 @@ from importance import IMPORTANCE, MUST_LINE  # noqa: E402
 import ads  # noqa: E402
 from official import OFFICIAL  # noqa: E402
 from urllib.parse import quote as _q  # noqa: E402
-from trailers import TRAILERS, TRAILERS_JA  # noqa: E402
+from trailers import TRAILERS, TRAILERS_JA, doomsday_videos_html  # noqa: E402
 import film_guides  # noqa: E402
 from film_guides import GUIDES as FILM_GUIDES, NO_STORY  # noqa: E402
 
 BASE_URL = "https://mocchima.com/doomsday-guide/"
-UPDATED = "2026-11-30"
+UPDATED = "2026-12-01"
 SITE_NAME = "ドゥームズデイ予習ガイド"
 
 # Google Search Console の「HTMLタグ」で確認するときの content の値（例: "abc123..."）
@@ -382,7 +382,7 @@ def row(t, anchor=True):
   <div class="main">
     <span class="meta"><span>視聴順 {t["order"]:02d}</span><span>作中 {e(t["era"])}</span><span>{e(t["year"])}年・{e(t["kind"])}</span></span>
     {official_badge(t)}<h3 class="title">{e(t["title"])}</h3>
-    <p class="desc">{e(t["line"])}</p>{trailer_button(t) if t["goal"] else ""}{relmap_link(t)}
+    <p class="desc">{e(t["line"])}</p>{(trailer_button(t) + doomsday_videos_html("ja", e)) if t["goal"] else ""}{relmap_link(t)}
   </div>
   <span class="pill {imp_class(t)}">{e(imp_text(t))}</span>{detail}
 </li>"""

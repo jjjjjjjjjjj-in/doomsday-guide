@@ -83,3 +83,67 @@ TRAILERS_JA = {
     #   title「「アベンジャーズ／ドゥームズデイ」本予告編｜12月18日(金)劇場公開｜MARVEL(マーベル)」を確認（2026-11-23 公開）。
     "avengers-doomsday": ("https://www.youtube.com/watch?v=9LYsxzFHF1E", CHANNELS["marvel_jp"][0]),
 }
+
+# 『ドゥームズデイ』の予告編・CMの一覧（目的の作品の欄の「予告編・CMをもっと見る」に出す。日本語版・英語版の両方）。
+#   運営者の希望（2026-12-01）: 英語でも日本語でも、公式の予告が出るたびに追加する。
+#   追加の手順は上と同じ（公式チャンネルの動画だけ。oEmbed で author_name と title を確認してから入れる）。
+#   #shorts（縦の短い版）、同じ予告の重複アップロード、予告ではない動画（メイキング・マナー動画・グッズなど）は入れない。
+#   各グループの中は新しい順。項目は (日本語の名前, 英語の名前, [(版の名前（日本語）, 版の名前（英語）, 動画ID), ...])。
+#   2026-12-01 に全件を oEmbed で確認済み。
+DOOMSDAY_VIDEOS = [
+    {
+        "channel": "marvel_jp",
+        "name_ja": "日本の公式（マーベル公式）",
+        "name_en": "Japan official channel (Marvel Japan)",
+        "items": [
+            ("SPOT「ストーリー」編 15秒", "Japan TV spot \"Story\" (15 sec)", [("吹替版", "Japanese dub", "HAIE2j5-SRo"), ("字幕版", "Subtitled", "K6QAF8o1ri8")]),
+            ("SPOT「レガシー」編", "Japan TV spot \"Legacy\"", [("吹替版", "Japanese dub", "PhUpK1naLCI"), ("字幕版", "Subtitled", "bHv1iYDBLP8")]),
+            ("SPOT「ストーリー」編 30秒", "Japan TV spot \"Story\" (30 sec)", [("吹替版", "Japanese dub", "IRhdfl7p6d0"), ("字幕版", "Subtitled", "eFgprUpLPok")]),
+            ("本予告編", "Final trailer (Japan)", [("", "", "9LYsxzFHF1E")]),
+            ("SPOT「アッセンブル」編", "Japan TV spot \"Assemble\"", [("30秒", "30 sec", "XPAZKuzZz1M"), ("15秒", "15 sec", "MaACZSolz_0")]),
+            ("ティザー予告（日本語吹替版）", "Teaser trailer (Japanese dub)", [("", "", "U3i67MLyVG4")]),
+            ("新予告（日本語吹替版）", "New trailer (Japanese dub)", [("フル", "Full", "AvMLH5YvVOo"), ("30秒", "30 sec", "CF94NvT17xo")]),
+            ("特別映像（MLBのスター選手とアベンジャーズ）", "Special video (MLB stars × Avengers)", [("", "", "fqp1FRDpfl0")]),
+            ("SPOT「行くぞ」編", "Japan TV spot \"Let's go\"", [("30秒", "30 sec", "LDGBar70Xmk"), ("15秒", "15 sec", "HiT7rg8YvgA")]),
+            ("新予告", "New trailer (Japan)", [("", "", "oHuD0vPeSKM")]),
+            ("ティザー予告", "Teaser trailer (Japan)", [("", "", "BPJ97kmvbKc")]),
+        ],
+    },
+    {
+        "channel": "marvel",
+        "name_ja": "アメリカの公式（Marvel Entertainment・英語）",
+        "name_en": "Marvel Entertainment (US official channel)",
+        "items": [
+            ("最終予告編（Final Trailer）", "Final Trailer", [("", "", "Wb8Tq_HD4E8")]),
+            ("特別映像「The Return」", "The Return", [("", "", "Fg0jyss_YnU")]),
+            ("テレビCM（30秒）", "TV spot (30 sec)", [("", "", "UfNu7pcR0e8")]),
+            ("特別映像（Special Look）", "Special Look", [("", "", "X1aFkAkFASk")]),
+            ("予告編（Official Trailer）", "Official Trailer", [("", "", "irVNGjRFZGk")]),
+            ("ティザー「Only in Theaters」", "Teaser: Only in Theaters", [("", "", "399Ez7WHK5s")]),
+            ("ティザー「X-MENが帰ってくる」", "Teaser: The X-Men Will Return", [("", "", "kH1XlwHQv9o")]),
+            ("ティザー「ソーが帰ってくる」", "Teaser: Thor Will Return", [("", "", "1clWprLC5Ak")]),
+            ("ティザー「スティーブ・ロジャースが帰ってくる」", "Teaser: Steve Rogers Will Return", [("", "", "UiMg566PREA")]),
+        ],
+    },
+]
+
+
+def doomsday_videos_html(lang, esc):
+    """目的の作品の欄に出す、たためる予告編・CMの一覧（外部リンクだけ。埋め込みはしない）"""
+    ja = lang != "en"
+    count = sum(len(it[2]) for g in DOOMSDAY_VIDEOS for it in g["items"])
+    groups = []
+    for g in (DOOMSDAY_VIDEOS if ja else DOOMSDAY_VIDEOS[::-1]):  # 英語版はアメリカの公式を先に出す
+        lis = []
+        for name_ja, name_en, versions in g["items"]:
+            links = []
+            for v_ja, v_en, vid in versions:
+                label = (v_ja if ja else v_en) or ("見る" if ja else "Watch")
+                links.append(f'<a href="https://www.youtube.com/watch?v={esc(vid)}" target="_blank" rel="noopener">{esc(label)}</a>')
+            lis.append(f'<li><span class="tv-name">{esc(name_ja if ja else name_en)}</span><span class="tv-links">{"".join(links)}</span></li>')
+        groups.append(f'<h4>{esc(g["name_ja"] if ja else g["name_en"])}</h4><ul>{"".join(lis)}</ul>')
+    summary = f"予告編・CMをもっと見る（公式 {count}本）" if ja else f"More official trailers & TV spots ({count})"
+    note = ("どれも公式チャンネルの動画です（YouTubeが別のタブで開きます）。新しいものが出たら追加します。" if ja
+            else "All videos are from official channels and open on YouTube in a new tab. New ones are added as they come out.")
+    return (f'<details class="trailer-more"><summary>{summary}</summary><div class="tv-body">'
+            f'<p class="tv-note">{note}</p>{"".join(groups)}</div></details>')

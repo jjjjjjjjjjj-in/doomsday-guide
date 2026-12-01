@@ -11,7 +11,7 @@ sys.path.insert(0, os.path.join(SRC, "en"))
 
 import build as ja  # noqa: E402
 import ads  # noqa: E402
-from build import (site_toc, contents_box, number_headings, BASE_URL, UPDATED, TITLES, TRAILERS, MUST_LINE, imp_class, jsonld,  # noqa: E402,F401
+from build import (site_toc, contents_box, number_headings, BASE_URL, UPDATED, TITLES, TRAILERS, MUST_LINE, doomsday_videos_html, imp_class, jsonld,  # noqa: E402,F401
                    amazon_url, rakuten_url, banner, e, head)
 from titles_en_a import TITLES_EN_A  # noqa: E402
 from titles_en_b import TITLES_EN_B  # noqa: E402
@@ -193,7 +193,7 @@ def row(t, anchor=True):
   <div class="main">
     <span class="meta"><span>Order {t["order"]:02d}</span><span>Set in {e(t["era"])}</span><span>{e(t["year"])} · {e(t["kind"])}</span></span>
     {ja.official_badge(t, "Official 15")}<h3 class="title">{e(t["title"])}</h3>
-    <p class="desc">{e(t["line"])}</p>{trailer_button(t) if t["goal"] else ""}{relmap_link(t)}
+    <p class="desc">{e(t["line"])}</p>{(trailer_button(t) + doomsday_videos_html("en", e)) if t["goal"] else ""}{relmap_link(t)}
   </div>
   <span class="pill {imp_class(t)}">{e(imp_text(t))}</span>{detail}
 </li>"""
