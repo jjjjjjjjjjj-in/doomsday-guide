@@ -27,7 +27,7 @@ import film_guides  # noqa: E402
 from film_guides import GUIDES as FILM_GUIDES, NO_STORY  # noqa: E402
 
 BASE_URL = "https://mocchima.com/doomsday-guide/"
-UPDATED = "2026-12-01"
+UPDATED = "2026-12-21"
 SITE_NAME = "ドゥームズデイ予習ガイド"
 
 # Google Search Console の「HTMLタグ」で確認するときの content の値（例: "abc123..."）
@@ -242,7 +242,7 @@ def footer(prefix=""):
     if ads.AMAZON_TAG:
         disclosure += '<p>Amazonのアソシエイトとして、当サイトは適格販売により収入を得ています。</p>\n'
     return banner("bottom") + f"""<footer>
-{disclosure}<p>キャスト情報はマーベル・スタジオ／ディズニーの公式発表に基づいています（最終確認 {UPDATED}）。噂や報道の段階の情報はその旨を明記しています。重要度は公開前の公式情報をもとにした運営者の判断による目安で、公開後の内容を保証するものではありません。</p>
+{disclosure}<p>キャスト情報はマーベル・スタジオ／ディズニーの公式発表に基づいています（最終確認 {UPDATED}）。噂や報道の段階の情報はその旨を明記しています。重要度は、公開前の公式情報をもとに運営者が決めた目安です。</p>
 <p>出典：<a href="https://thewaltdisneycompany.com/news/marvel-studios-avengers-doomsday-cast/" rel="noopener">Marvel Studios Announces 'Avengers: Doomsday' Cast</a>／<a href="https://marvel.disney.co.jp/movie/avengers-doomsday" rel="noopener">『アベンジャーズ／ドゥームズデイ』日本公式サイト</a></p>
 <p>アクセス解析（Googleアナリティクス）と広告の仕組みについては<a href="{PRIVACY_URL}">プライバシーポリシー</a>をご覧ください。 <a href="https://mocchima.com/about.html">運営者情報・お問い合わせ</a></p>
 <p>当サイトは個人が運営する非公式ファンサイトです。Marvel Studios、The Walt Disney Company、Sony Pictures、20th Century Studios とは関係ありません。作品名・キャラクター名は各権利者の商標です。</p>
@@ -410,7 +410,7 @@ def build_index():
         ("X-MENの映画も観たほうがいいですか？",
          "旧X-MENのメンバーがドゥームズデイに戻ってくるので、" + "、".join(f"『{t['title']}』" for t in x_must) + "は観ておくのがおすすめです。詳しくはX-MENの解説記事にまとめています。"),
         ("『アベンジャーズ／ドゥームズデイ』の公開日はいつですか？",
-         "2026年12月18日（金）に日米同時公開です。"),
+         "2026年12月18日（金）に日米同時公開されました。"),
     ]
     faq_html = "".join(f"<div class=\"faq-item\"><h3>{e(q)}</h3><p>{e(a)}</p></div>" for q, a in faq)
     schema = {
@@ -432,15 +432,19 @@ def build_index():
   <p class="lead">マーベルが好きで、ちゃんと理解してから映画館に行きたい人のためのガイドです。全作品に10点満点の重要度をつけました。<strong>重要度5以上の{must_total}本は、必ず観てほしい作品</strong>です。各作品の「詳しく見る」で、あらすじや他作品とのつながり、観なかった場合に分からなくなることも確認できます。</p>
   <p class="updated-on">最終更新 {UPDATED} ・ <a href="{film_guides.TOP_URL}">作品ガイド（別サイト）</a> ・ <a href="en/" hreflang="en" lang="en">English</a></p>
 </header>
+
+<section class="release" aria-label="公開のお知らせ">
+  <p class="release-date">2026年12月18日</p>
+  <p class="release-title"><span class="nb">公開</span><span class="nb">おめでとう！</span></p>
+  <p class="release-text">『アベンジャーズ／ドゥームズデイ』、ついに公開です。</p>
+  <a class="release-link" href="https://mocchima.com/avengers-doomsday/">映画のくわしい解説を見る</a>
+  <p class="release-note">解説のページには結末のネタバレがあります（ネタバレの所には印があります）。</p>
+</section>
 {site_toc([("#checklist", "チェックリスト"), ("#list-must", "① 必ず観るべき"), ("#list-all", "② 全作品"), ("#faq", "よくある質問"),
            ("#articles", "解説記事"), ("#guides", "作品ガイド"), ("#pdf", "印刷用PDF"), ("en/", "English")], "目次")}
 {contents_box([("#checklist", "チェックリスト"), ("#list-must", "① 必ず観るべき作品"), ("#list-all", "② 全作品"), ("#faq", "よくある質問"), ("#articles", "解説記事"), ("#guides", "作品ガイド"), ("#pdf", "印刷用チェックリスト（PDF）")])}
 
-<section class="stats" aria-label="公開までの日数と視聴の進み具合">
-  <div class="stat">
-    <div class="stat-label">公開まで（2026年12月18日 日米同時公開）</div>
-    <div class="stat-num" id="countdown">--<span>日</span></div>
-  </div>
+<section class="stats" aria-label="視聴の進み具合">
   <div class="stat">
     <div class="stat-label">必ず観るべき作品（重要度5以上）</div>
     <div class="stat-num" id="progress-must">0<span>/ {must_total}本</span></div>

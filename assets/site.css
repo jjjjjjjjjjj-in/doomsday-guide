@@ -58,6 +58,16 @@ h1 small { display: block; font-family: var(--body); font-weight: 900; font-size
 /* 本文の段落中の大事な太字だけに薄い金色のマーカー（ボタン・作品名・見出し・箇条書きの項目名には付けない） */
 .article p strong, .callout strong, .tier-section > header p strong { background: linear-gradient(transparent 55%, var(--marker) 55%); padding: 0 1px; }
 
+/* 公開のお知らせ（2026-12-18 公開。それまでは「公開まで○日」だった） */
+.release { background: #07150d; color: #fff; border: 2px solid #d9b64a; border-radius: 12px; padding: 24px 18px; margin: 16px 0; text-align: center; display: grid; gap: 8px; justify-items: center; }
+.release p { margin: 0; }
+.release-date { color: #d9b64a; font-weight: 700; font-size: 18px; letter-spacing: .06em; }
+.release-title { font-size: clamp(30px, 8.5vw, 48px); font-weight: 900; line-height: 1.25; }
+.release-text { font-size: 15px; }
+.release-link { display: inline-block; margin-top: 6px; background: #d9b64a; color: #07150d; font-weight: 800; padding: 12px 20px; border-radius: 8px; text-decoration: none; }
+.release-link:hover { background: #ecce6c; }
+.release-note { font-size: 13px; color: #cfdcd3; }
+
 .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; }
 .stat { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; display: grid; gap: 6px; align-content: start; }
 .stat-label { font-size: 12px; color: var(--muted); letter-spacing: .06em; }

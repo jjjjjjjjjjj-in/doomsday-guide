@@ -32,6 +32,7 @@
 - トップと記事のページには、上に「目次」の帯（`build.py` の site_toc。押すとその場所・ページへ飛ぶ。スクロールしても上に残る）を出す。トップの「作品ガイド」欄は押すと開く形（運営者の希望、2026-11-02）。
 - `build.py` の `GOOGLE_SITE_VERIFICATION`: Google Search Console の確認コード。`GA_MEASUREMENT_ID`: Google アナリティクス（全サイト共通 G-KDFL8GPPRZ）。フッターから共通のプライバシーポリシー（https://mocchima.com/privacy.html）にリンクする。
 - `site.css` / `app.js` / `sticky.js`: 見た目と動き。白背景、タイトルは濃いグリーン、見出しは紺。
+- 2026-12-21: 映画の公開に合わせ、「公開まで○日」をやめて、トップの最初に「2026年12月18日 公開おめでとう！」の枠（`build.py`・`build_en.py` の release）を出した（運営者の希望）。記事のキャスト情報は「公開前の情報」と明記し、実際に出た人はネタバレになるので作品ガイドだけに書く。
 - 英語版の広告は `ads.py` の `AMAZON_TAG_US`（アメリカのAmazonアソシエイト）を入れると amazon.com に切り替わる。
 - 英語版は /en/ に出力する。`build_en.py` が `src/en/`（`titles_en_*.py` の作品の英文、`articles_en.py` の記事）を使い、並び・重要度・予告編・広告は日本語版と共通。日本語の作品や記事を直したら、英語版の同じ項目も合わせて直す。
 

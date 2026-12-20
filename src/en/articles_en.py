@@ -6,7 +6,8 @@ ARTICLES_EN = [
         desc="The officially announced cast of Avengers: Doomsday, kept separate from rumored names, with the titles to watch for each character.",
         updated="2026-11-02",
         body="""
-<p>Avengers: Doomsday opens in theaters on December 18, 2026, in the US and Japan. When you choose what to watch first, the most important question is <strong>who is in it</strong>. This page keeps the cast officially announced by Marvel Studios clearly separate from names that are only reported or rumored.</p>
+<p>Avengers: Doomsday opened in theaters on December 18, 2026, in the US and Japan. When you choose what to watch first, the most important question is <strong>who is in it</strong>. This page keeps the cast officially announced by Marvel Studios clearly separate from names that are only reported or rumored.</p>
+<p class="callout">This article covers <strong>what was officially announced before release</strong>. Who actually appears in the film is a spoiler, so we keep that in our <a href="https://mocchima.com/avengers-doomsday/en/">Avengers: Doomsday film guide</a>.</p>
 
 <h2>How the cast was announced</h2>
 <ul>
@@ -57,15 +58,15 @@ ARTICLES_EN = [
 <li><strong>Cassie Lang (Kathryn Newton)</strong>: Reported to appear, based on information from the set.</li>
 </ul>
 
-<h2>Still rumors (no official announcement)</h2>
+<h2>Rumored before release (no official announcement)</h2>
 <ul>
-<li><strong>Hugh Jackman (Wolverine)</strong>: Many fans hope he appears, but nothing has been announced. Some reports say he will appear in the next film, Secret Wars, instead.</li>
-<li><strong>Tobey Maguire (Spider-Man)</strong>: Photos said to be from the set have circulated, but nothing is confirmed.</li>
+<li><strong>Hugh Jackman (Wolverine)</strong>: Many fans hoped he would appear, but nothing was announced before release.</li>
+<li><strong>Tobey Maguire (Spider-Man)</strong>: Photos said to be from the set circulated, but nothing was announced before release.</li>
 </ul>
-<p>This guide does not put titles tied to rumored actors in the must-watch list (Logan is rated 4, and the Tobey Maguire Spider-Man trilogy is listed for reference). If their casting is officially announced, the ratings will be reviewed.</p>
+<p>This guide does not put titles tied to rumored actors in the must-watch list (Logan is rated 4, and the Tobey Maguire Spider-Man trilogy is listed for reference). The ratings were set using pre-release information.</p>
 
 <h2>A cast list does not tell you their role</h2>
-<p>Knowing who is cast does not tell you how big their role is or which point in time a character comes from. For example, it has not been officially revealed whether the classic X-Men come from after Days of Future Past. The importance ratings in this guide are <strong>estimates that include some guesswork</strong>, based on official information before release.</p>
+<p>Knowing who is cast does not tell you how big their role is or which point in time a character comes from. For example, it was not revealed before release whether the classic X-Men come from after Days of Future Past. The importance ratings in this guide are <strong>estimates that include some guesswork</strong>, based on official information before release.</p>
 """,
     ),
     dict(
@@ -86,7 +87,7 @@ ARTICLES_EN = [
 <li>Beast (Kelsey Grammer)</li>
 <li>Gambit (Channing Tatum)</li>
 </ul>
-<p>Wolverine (Hugh Jackman) has <strong>not been officially announced</strong>.</p>
+<p>Wolverine (Hugh Jackman) was <strong>not officially announced before release</strong>.</p>
 
 <h2>The short answer: six films</h2>
 <h3>Must-watch (importance 5 or higher)</h3>
@@ -112,7 +113,7 @@ ARTICLES_EN = [
 
 <h2>How do Cyclops and Professor X come back?</h2>
 <p>Cyclops and Professor X die in <a href="../#x-men-last-stand">X-Men: The Last Stand</a>. History is then rewritten in <a href="../#x-men-days-of-future-past">Days of Future Past</a>, which ends with Cyclops alive again.</p>
-<p>In an August 2025 interview, Cyclops actor James Marsden joked: "I'm dead. Well, maybe not." Which point in time his Cyclops comes from has not been officially revealed.</p>
+<p>In an August 2025 interview, Cyclops actor James Marsden joked: "I'm dead. Well, maybe not." Which point in time his Cyclops comes from was not revealed before release.</p>
 
 <h2>In memory of Patrick Stewart</h2>
 <p>Patrick Stewart, who played Professor X (Charles Xavier) in the <a href="../#x-men">X-Men</a> films, died on October 28, 2026, at the age of 86 (his family cited Alzheimer's disease and Lewy body dementia). His return as Professor X in Avengers: Doomsday is reported to be his final screen role. Our thoughts are with his family and friends.</p>
@@ -120,9 +121,9 @@ ARTICLES_EN = [
 <p>Eric Dane, who played the mutant Multiple Man in <a href="../#x-men-last-stand">X-Men: The Last Stand</a>, died of complications from ALS on February 19, 2026, at the age of 53. Our thoughts are with his family and friends.</p>
 
 <h2>Our guess: do the X-Men come from the world of Apocalypse and Dark Phoenix?</h2>
-<p class="callout">This section is the site owner's own guess, not an official announcement.</p>
+<p class="callout">This is the site owner's own guess, written before release. It is not an official announcement.</p>
 <p>We think the X-Men who appear in Doomsday probably come from the world of <a href="../#x-men-apocalypse">X-Men: Apocalypse</a> and <a href="../#x-men-dark-phoenix">Dark Phoenix</a>. History is rewritten at the end of Days of Future Past, and these two films tell what happens next in that new history.</p>
-<p>Keep in mind that the younger cast, including James McAvoy and Michael Fassbender, plays these roles in those two films, while the confirmed Doomsday cast are the actors from the original trilogy. We will not know which point in time they come from until the film opens. If you want to enjoy the theory, these two films are worth watching too.</p>
+<p>Keep in mind that the younger cast, including James McAvoy and Michael Fassbender, plays these roles in those two films, while the confirmed Doomsday cast are the actors from the original trilogy. To see how it turned out, check our <a href="https://mocchima.com/avengers-doomsday/en/">Avengers: Doomsday film guide</a> (spoilers). If you want to enjoy the theory, these two films are worth watching too.</p>
 
 <h2>What about First Class?</h2>
 <p>First Class, the first film with the younger cast, is not included in this guide. If you are short on time, starting from Days of Future Past, which features both generations, keeps the story connected.</p>

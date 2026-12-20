@@ -141,7 +141,7 @@ def footer(prefix, ja_link):
     if US or ads.AMAZON_TAG:
         disclosure += '<p>As an Amazon Associate, this site earns from qualifying purchases.</p>\n'
     return banner("bottom") + f"""<footer>
-{disclosure}<p>Cast information is based on official announcements from Marvel Studios and Disney (last checked {UPDATED}). Reported or rumored information is labeled as such. Importance ratings are the site owner's estimates based on official information before release and do not guarantee anything about the film.</p>
+{disclosure}<p>Cast information is based on official announcements from Marvel Studios and Disney (last checked {UPDATED}). Reported or rumored information is labeled as such. Importance ratings are the site owner's own estimates, made before release from official information.</p>
 <p>Sources: <a href="https://thewaltdisneycompany.com/news/marvel-studios-avengers-doomsday-cast/" rel="noopener">Marvel Studios Announces 'Avengers: Doomsday' Cast</a> / <a href="https://marvel.disney.co.jp/movie/avengers-doomsday" rel="noopener">Avengers: Doomsday official site (Japan)</a></p>
 <p>For how this site uses analytics (Google Analytics) and ads, see the <a href="{ja.PRIVACY_URL}#en">privacy policy</a>. About the operator and contact: <a href="https://mocchima.com/about.html">About (Japanese)</a>.</p>
 <p>This is an unofficial fan site run by an individual. It is not affiliated with Marvel Studios, The Walt Disney Company, Sony Pictures or 20th Century Studios. Titles and character names are trademarks of their respective owners.</p>
@@ -241,15 +241,19 @@ def build_index(titles):
   <p class="lead">A guide for Marvel fans who want to understand the story properly before heading to the theater. Every title has a 10-point importance rating. <strong>The {must_total} titles rated 5 or higher are the ones you should not miss.</strong> Open "More details" on any title to see the story, how it connects to other titles, and what you might miss if you skip it.</p>
   <p class="updated-on">Last updated {UPDATED} · <a href="{film_guides.TOP_URL}en/">Film guides (separate sites)</a> · <a href="../" hreflang="ja" lang="ja">日本語</a></p>
 </header>
+
+<section class="release" aria-label="Release news">
+  <p class="release-date">December 18, 2026</p>
+  <p class="release-title">It's finally here!</p>
+  <p class="release-text">Avengers: Doomsday is out now.</p>
+  <a class="release-link" href="https://mocchima.com/avengers-doomsday/en/">Read the full film guide</a>
+  <p class="release-note">The film guide contains full spoilers, marked section by section.</p>
+</section>
 {site_toc([("#checklist", "Checklist"), ("#list-must", "① Must-watch"), ("#list-all", "② All titles"), ("#faq", "FAQ"),
            ("#articles", "Articles"), ("#guides", "Film guides"), ("#pdf", "Printable PDF"), ("../", "日本語")], "Contents")}
 {contents_box([("#checklist", "Checklist"), ("#list-must", "① Must-watch titles"), ("#list-all", "② All titles"), ("#faq", "FAQ"), ("#articles", "Articles"), ("#guides", "Film guides"), ("#pdf", "Printable checklists (PDF)")], "Contents")}
 
-<section class="stats" aria-label="Days until release and your progress">
-  <div class="stat">
-    <div class="stat-label">Days until release (December 18, 2026)</div>
-    <div class="stat-num" id="countdown">--<span>days</span></div>
-  </div>
+<section class="stats" aria-label="Your progress">
   <div class="stat">
     <div class="stat-label">Must-watch titles (importance 5+)</div>
     <div class="stat-num" id="progress-must">0<span>/ {must_total}</span></div>

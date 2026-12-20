@@ -67,11 +67,6 @@
   }
   window.addEventListener("hashchange", openFromHash);
 
-  // 公開日（日本時間 2026/12/18）までの日数
-  const release = new Date("2026-12-18T00:00:00+09:00");
-  const days = Math.ceil((release - new Date()) / 86400000);
-  document.getElementById("countdown").innerHTML = days > 0 ? `${days}<span>${EN ? "days" : "日"}</span>` : (EN ? "Out now" : "公開中");
-
   paint();
   openFromHash();
 })();

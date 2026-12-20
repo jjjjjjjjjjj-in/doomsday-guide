@@ -4,6 +4,7 @@
 TOP_URL = "https://mocchima.com/marvel/"  # 作品ガイドの一覧（もっちぃまのトップへは案内しない。運営者の希望、2026-11-02）
 
 GUIDES = {
+    "avengers-doomsday": ("https://mocchima.com/avengers-doomsday/", "https://mocchima.com/avengers-doomsday/en/"),
     # slug: (日本語ページ, 英語ページ)
     "captain-america-first-avenger": ("https://mocchima.com/captain-america-first-avenger/", "https://mocchima.com/captain-america-first-avenger/en/"),
     "captain-marvel": ("https://mocchima.com/captain-marvel/", "https://mocchima.com/captain-marvel/en/"),
